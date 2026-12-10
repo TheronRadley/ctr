@@ -1,0 +1,6 @@
+ctr
+rootfs/
+*.test
+coverage.out
+.idea/
+.vscode/
